@@ -1,0 +1,3 @@
+On the machine you develop we assume that:
+* A SQL Server instance is available with NO NAME (default instance)
+* A SQL User PPAdmin / PPAdmin exists with either db_creator role, or db_ower of a database called PP
