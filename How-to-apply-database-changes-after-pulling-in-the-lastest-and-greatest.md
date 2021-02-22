@@ -1,9 +1,12 @@
-(Copied from the bookstore tutorial https://docs.abp.io/en/abp/latest/Tutorials/Part-1?UI=Blazor&DB=EF)
+(Copied from the bookstore tutorial https://docs.abp.io/en/abp/latest/Tutorials/Part-1?UI=Blazor&DB=EF
+And https://docs.microsoft.com/en-us/ef/core/cli/powershell)
 Add Database Migration
 The startup template uses EF Core Code First Migrations to create and maintain the database schema. 
 
 1. Open the Package Manager Console (PMC) under the menu Tools > NuGet Package Manager.
 2. Open Package Manager Console
+3. Install-Package Microsoft.EntityFrameworkCore.Tools
+4. Get-Help about_EntityFrameworkCore
 3. Select the Acme.BookStore.EntityFrameworkCore.DbMigrations as the default project and execute the following command:
 4. `Add-Migration "Created_Book_Entity"`
 
