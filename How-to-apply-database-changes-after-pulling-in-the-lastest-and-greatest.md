@@ -2,7 +2,7 @@
 Add Database Migration
 The startup template uses EF Core Code First Migrations to create and maintain the database schema. 
 
-1.Open the Package Manager Console (PMC) under the menu Tools > NuGet Package Manager.
+1. Open the Package Manager Console (PMC) under the menu Tools > NuGet Package Manager.
 2. Open Package Manager Console
 3. Select the Acme.BookStore.EntityFrameworkCore.DbMigrations as the default project and execute the following command:
 4. `Add-Migration "Created_Book_Entity"`
